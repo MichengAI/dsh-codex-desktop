@@ -196,7 +196,7 @@ O aplicativo também integra o [DSH Better Sidebar](https://github.com/omdsh-dev
 
 Documentação de transição: [Resumo da arquitetura base](docs/00-交接入口/05-技术架构基线.md) · [Arquitetura base do launcher desktop](docs/03-技术架构/00-桌面启动器架构基线.md).
 
-Para desenvolvimento são necessários Windows, Node.js `24.21.0` e pnpm `11.26.0`.
+Para desenvolvimento são necessários Windows, Node.js `24.24.0` e pnpm `11.26.0`.
 
 ```powershell
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8

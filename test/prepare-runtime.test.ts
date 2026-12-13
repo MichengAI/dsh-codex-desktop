@@ -30,11 +30,11 @@ test('项目配置包含 Linux x64 与 ARM64 的随包 Node SHA256', async () =>
   }
   assert.equal(
     resolveBundledNodeSha256(manifest.config?.bundledNodeSha256, 'linux', 'x64'),
-    '7FDE7B8AFA198DA66257F42EE2001D874C7355631E6D1579A5FB5EF1F246DF4C',
+    '33A44002E9325102D5C6B62DED489D780FA5DE598991538BC3C83187718CE48F',
   )
   assert.equal(
     resolveBundledNodeSha256(manifest.config?.bundledNodeSha256, 'linux', 'arm64'),
-    '0F8949D1028F6D61506B2D5BC57E7E6FE893D7B1997509B7847294FC9C616584',
+    'B8F5804352B9AA4F85B08680B5F0F9D98B3FA1F8962BA6666B81BC9D4E1BC04D',
   )
 })
 
@@ -224,10 +224,10 @@ test('官方运行时使用 npm 安装以兼容预发布 peer 依赖', () => {
     '--no-fund',
     '--allow-scripts=@deepseek-ai/dsh-subprocess-local,@google/genai,koffi,node-pty,protobufjs',
     '--registry=https://registry.npmjs.org/',
-    '@deepseek-ai/dsh@0.2.3-alpha.3',
-    '@deepseek-ai/cordis-plugin-group@1.2.0-alpha.2',
-    '@deepseek-ai/dsh-scope@0.2.3-alpha.3',
-    '@deepseek-ai/dsh-timeout@0.2.3-alpha.3',
+    '@deepseek-ai/dsh@0.3.0-rc.1',
+    '@deepseek-ai/cordis-plugin-group@1.2.0',
+    '@deepseek-ai/dsh-scope@0.3.0-rc.1',
+    '@deepseek-ai/dsh-timeout@0.3.0-rc.1',
   ])
 })
 
@@ -238,10 +238,10 @@ test('npm 全局安装目录按平台归一化', () => {
 
 test('官方运行时把 DSH 和启动 peer 一起装成 npm 顶层依赖', () => {
   assert.deepEqual(officialRuntimeNpmDependencies(), {
-    '@deepseek-ai/dsh': '0.2.3-alpha.3',
-    '@deepseek-ai/cordis-plugin-group': '1.2.0-alpha.2',
-    '@deepseek-ai/dsh-scope': '0.2.3-alpha.3',
-    '@deepseek-ai/dsh-timeout': '0.2.3-alpha.3',
+    '@deepseek-ai/dsh': '0.3.0-rc.1',
+    '@deepseek-ai/cordis-plugin-group': '1.2.0',
+    '@deepseek-ai/dsh-scope': '0.3.0-rc.1',
+    '@deepseek-ai/dsh-timeout': '0.3.0-rc.1',
   })
 })
 

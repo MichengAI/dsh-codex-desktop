@@ -1,6 +1,6 @@
 {
   "name": "deepseek-harness-desktop",
-  "version": "1.0.102",
+  "version": "1.0.103",
   "description": "DeepSeek Harness 原生桌面启动器",
   "author": "MichengAI",
   "desktopName": "DSH Codex Desktop",
@@ -9,19 +9,19 @@
   "type": "module",
   "packageManager": "pnpm@11.26.0",
   "engines": {
-    "node": "24.21.0",
+    "node": "24.24.0",
     "pnpm": "11.26.0"
   },
   "config": {
-    "bundledNodeVersion": "v24.21.0",
+    "bundledNodeVersion": "v24.24.0",
     "bundledNodeSha256": {
-      "win32-x64": "BA4E6D110E8C1592A1ECD390F6B05F3DA124B13871A5BE62B341A07A853C6C32",
-      "darwin-arm64": "E4B5A3AF0E05C75DE2EAE013904145F40FE7FC2A6E6F17510128BF45CCA4E79B",
-      "darwin-x64": "7ABCF39BD37AB251015337FF75304D7555F0D8E88C6E0FBF04BCE8CE34636F49",
-      "linux-arm64": "0F8949D1028F6D61506B2D5BC57E7E6FE893D7B1997509B7847294FC9C616584",
-      "linux-x64": "7FDE7B8AFA198DA66257F42EE2001D874C7355631E6D1579A5FB5EF1F246DF4C"
+      "win32-x64": "48D1892809AC34D21AED7B21B3FBF6D6A4273B34A6637215E02F2D8FCEFCB38E",
+      "darwin-arm64": "83F766C7D54F39F0F8F99BF6AE4364C1DB505399C2FB270155D3D975D2789C37",
+      "darwin-x64": "2E7DDCF69DDC3C213D7BF1E9D01CFA979E8B2D55473968F74C3F2F8D7DE987B1",
+      "linux-arm64": "B8F5804352B9AA4F85B08680B5F0F9D98B3FA1F8962BA6666B81BC9D4E1BC04D",
+      "linux-x64": "33A44002E9325102D5C6B62DED489D780FA5DE598991538BC3C83187718CE48F"
     },
-    "bundledDshVersion": "0.2.3-alpha.3"
+    "bundledDshVersion": "0.3.0-rc.1"
   },
   "main": "dist/src/main.js",
   "scripts": {

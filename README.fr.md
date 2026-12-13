@@ -198,7 +198,7 @@ L'application intègre également [DSH Better Sidebar](https://github.com/omdsh-
 
 Documents de passation : [Synthèse de l'architecture de référence](docs/00-交接入口/05-技术架构基线.md) · [Architecture de référence du lanceur de bureau](docs/03-技术架构/00-桌面启动器架构基线.md).
 
-Le workflow de paquetage Windows exécute `pnpm smoke:upgrade <old-exe> <new-exe>` avant de téléverser les artefacts. Le développement requiert Windows, Node.js `24.21.0` et pnpm `11.26.0`.
+Le workflow de paquetage Windows exécute `pnpm smoke:upgrade <old-exe> <new-exe>` avant de téléverser les artefacts. Le développement requiert Windows, Node.js `24.24.0` et pnpm `11.26.0`.
 
 ```powershell
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8

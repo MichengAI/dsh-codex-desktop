@@ -196,7 +196,7 @@ DSH Codex Desktop превращает [DeepSeek Harness](https://github.com/dee
 
 Документация передачи: [Базовая архитектура](docs/00-交接入口/05-技术架构基线.md) · [Архитектура десктопного лаунчера](docs/03-技术架构/00-桌面启动器架构基线.md).
 
-Для разработки требуются Windows, Node.js `24.21.0` и pnpm `11.26.0`.
+Для разработки требуются Windows, Node.js `24.24.0` и pnpm `11.26.0`.
 
 ```powershell
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8

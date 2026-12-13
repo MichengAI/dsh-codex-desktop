@@ -198,7 +198,7 @@ La app también integra [DSH Better Sidebar](https://github.com/omdsh-dev/DSH-be
 
 Documentación de traspaso: [Resumen de la arquitectura base](docs/00-交接入口/05-技术架构基线.md) · [Arquitectura base del launcher de escritorio](docs/03-技术架构/00-桌面启动器架构基线.md).
 
-El trabajo de empaquetado de Windows ejecuta `pnpm smoke:upgrade <old-exe> <new-exe>` antes de subir artefactos. El desarrollo requiere Windows, Node.js `24.21.0` y pnpm `11.26.0`.
+El trabajo de empaquetado de Windows ejecuta `pnpm smoke:upgrade <old-exe> <new-exe>` antes de subir artefactos. El desarrollo requiere Windows, Node.js `24.24.0` y pnpm `11.26.0`.
 
 ```powershell
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8

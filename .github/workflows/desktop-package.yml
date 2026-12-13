@@ -56,7 +56,7 @@ jobs:
       - name: 配置 Node 24
         uses: actions/setup-node@v7
         with:
-          node-version: 24.21.0
+          node-version: 24.24.0
 
       - name: 配置 pnpm
         uses: pnpm/action-setup@v6
@@ -274,7 +274,7 @@ jobs:
       - name: 配置 Node 24
         uses: actions/setup-node@v7
         with:
-          node-version: 24.21.0
+          node-version: 24.24.0
 
       - name: 逐个下载各平台制品
         shell: pwsh

@@ -198,7 +198,7 @@ DSH Codex Desktop は [DeepSeek Harness](https://github.com/deepseek-ai/deepseek
 
 引継ぎドキュメント：[技術アーキテクチャベースライン要約](docs/00-交接入口/05-技术架构基线.md) · [デスクトップランチャーアーキテクチャベースライン](docs/03-技术架构/00-桌面启动器架构基线.md)。
 
-Windows パッケージングジョブは、成果物のアップロード前に `pnpm smoke:upgrade <old-exe> <new-exe>` を実行します。開発には Windows、Node.js `24.21.0`、pnpm `11.26.0` が必要です。
+Windows パッケージングジョブは、成果物のアップロード前に `pnpm smoke:upgrade <old-exe> <new-exe>` を実行します。開発には Windows、Node.js `24.24.0`、pnpm `11.26.0` が必要です。
 
 ```powershell
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8

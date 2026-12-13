@@ -196,7 +196,7 @@ Die Anwendung bindet zudem [DSH Better Sidebar](https://github.com/omdsh-dev/DSH
 
 Übergabedokumentation: [Zusammenfassung Architektur-Baseline](docs/00-交接入口/05-技术架构基线.md) · [Desktop-Launcher Architektur-Baseline](docs/03-技术架构/00-桌面启动器架构基线.md).
 
-Entwicklung erfordert Windows, Node.js `24.21.0` und pnpm `11.26.0`.
+Entwicklung erfordert Windows, Node.js `24.24.0` und pnpm `11.26.0`.
 
 ```powershell
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
