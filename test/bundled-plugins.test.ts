@@ -49,30 +49,30 @@ test('每个内置插件都钉死精确版本', () => {
       true,
     )
   }
-  assert.equal(BUNDLED_PLUGINS.find(plugin => plugin.packageName === 'dshmarket')?.version, '1.88.1')
-  assert.equal(BUNDLED_PLUGINS.find(plugin => plugin.packageName === 'dsh-context')?.version, '0.94.1')
+  assert.equal(BUNDLED_PLUGINS.find(plugin => plugin.packageName === 'dshmarket')?.version, '1.88.2')
+  assert.equal(BUNDLED_PLUGINS.find(plugin => plugin.packageName === 'dsh-context')?.version, '0.95.3')
   assert.deepEqual(Object.fromEntries(BUNDLED_PLUGINS.map(plugin => [plugin.packageName, plugin.version])), {
-    '@michengai/dsh-codex-ui': '2.4.20',
-    '@michengai/dsh-im-connect': '1.0.62',
-    '@michengai/dsh-automation': '1.1.7',
-    '@michengai/dsh-skills-manager': '1.5.11',
-    '@michengai/dsh-archive-manager': '1.8.1',
-    '@michengai/dsh-agency-agents': '1.4.7',
-    '@michengai/dsh-codex-pet': '1.1.6',
-    '@michengai/dsh-btw': '1.4.7',
-    '@michengai/dsh-simplify': '1.0.17',
-    '@michengai/dsh-code-review': '1.0.20',
-    '@michengai/dsh-pua': '1.0.19',
-    'dsh-better-sidebar': '0.34.0',
-    dshmarket: '1.88.1',
-    'dsh-context': '0.94.1',
+    '@michengai/dsh-codex-ui': '2.4.22',
+    '@michengai/dsh-im-connect': '1.0.63',
+    '@michengai/dsh-automation': '1.1.8',
+    '@michengai/dsh-skills-manager': '1.5.13',
+    '@michengai/dsh-archive-manager': '1.8.3',
+    '@michengai/dsh-agency-agents': '1.4.8',
+    '@michengai/dsh-codex-pet': '1.1.7',
+    '@michengai/dsh-btw': '1.4.8',
+    '@michengai/dsh-simplify': '1.0.18',
+    '@michengai/dsh-code-review': '1.0.21',
+    '@michengai/dsh-pua': '1.0.20',
+    'dsh-better-sidebar': '0.35.1',
+    dshmarket: '1.88.2',
+    'dsh-context': '0.95.3',
   })
 })
 
 test('官方 DSH 家族锁在同一个精确版本', () => {
   assert.equal(OFFICIAL_RUNTIME.packageName, '@deepseek-ai/dsh')
   assert.equal(OFFICIAL_RUNTIME.version, OFFICIAL_DSH_VERSION)
-  assert.equal(OFFICIAL_DSH_VERSION, '0.3.0-rc.1')
+  assert.equal(OFFICIAL_DSH_VERSION, '0.3.0-rc.2')
   assert.equal(seededPackageNames()[0], '@deepseek-ai/dsh')
   assert.equal(OFFICIAL_LAUNCH_PEERS[0]?.packageName, '@deepseek-ai/cordis-plugin-group')
   assert.equal(OFFICIAL_LAUNCH_PEERS[0]?.version, '1.2.0')

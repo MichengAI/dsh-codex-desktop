@@ -8,7 +8,7 @@ export interface BundledPlugin {
 }
 
 /** 官方 DSH 家族统一锁死的版本。打包和在线升级都按这一个号对齐。 */
-export const OFFICIAL_DSH_VERSION = '0.3.0-rc.1'
+export const OFFICIAL_DSH_VERSION = '0.3.0-rc.2'
 export const APPLY_PLUGIN_UPDATES_IPC = 'apply-plugin-updates'
 
 /** 官方 DSH 运行时。从 npm 安装，不依赖本地 deepseek-harness 源码。 */
@@ -17,7 +17,7 @@ export const OFFICIAL_RUNTIME: BundledPlugin = {
   version: OFFICIAL_DSH_VERSION,
 }
 
-/** 官方运行时启动必需、但 DSH 只声明为 peer 的包。auto-install-peers=false 时不会自动装上。0.3.0-rc.1 的启动树仍 peer scope、timeout 与 group。 */
+/** 官方运行时启动必需、但 DSH 只声明为 peer 的包。auto-install-peers=false 时不会自动装上。0.3.0-rc.2 的启动树仍 peer scope、timeout 与 group。 */
 export const OFFICIAL_LAUNCH_PEERS: readonly BundledPlugin[] = [
   { packageName: '@deepseek-ai/cordis-plugin-group', version: '1.2.0' },
   { packageName: '@deepseek-ai/dsh-scope', version: OFFICIAL_DSH_VERSION },
@@ -25,20 +25,20 @@ export const OFFICIAL_LAUNCH_PEERS: readonly BundledPlugin[] = [
 ]
 /** 随桌面端离线仓库分发的社区插件和插件市场组件。 */
 export const BUNDLED_PLUGINS: readonly BundledPlugin[] = [
-  { packageName: '@michengai/dsh-codex-ui', version: '2.4.20' },
-  { packageName: '@michengai/dsh-im-connect', version: '1.0.62' },
-  { packageName: '@michengai/dsh-automation', version: '1.1.7' },
-  { packageName: '@michengai/dsh-skills-manager', version: '1.5.11' },
-  { packageName: '@michengai/dsh-archive-manager', version: '1.8.1' },
-  { packageName: '@michengai/dsh-agency-agents', version: '1.4.7' },
-  { packageName: '@michengai/dsh-codex-pet', version: '1.1.6' },
-  { packageName: '@michengai/dsh-btw', version: '1.4.7' },
-  { packageName: '@michengai/dsh-simplify', version: '1.0.17' },
-  { packageName: '@michengai/dsh-code-review', version: '1.0.20' },
-  { packageName: '@michengai/dsh-pua', version: '1.0.19' },
-  { packageName: 'dsh-better-sidebar', version: '0.34.0' },
-  { packageName: 'dshmarket', version: '1.88.1' },
-  { packageName: 'dsh-context', version: '0.94.1' },
+  { packageName: '@michengai/dsh-codex-ui', version: '2.4.22' },
+  { packageName: '@michengai/dsh-im-connect', version: '1.0.63' },
+  { packageName: '@michengai/dsh-automation', version: '1.1.8' },
+  { packageName: '@michengai/dsh-skills-manager', version: '1.5.13' },
+  { packageName: '@michengai/dsh-archive-manager', version: '1.8.3' },
+  { packageName: '@michengai/dsh-agency-agents', version: '1.4.8' },
+  { packageName: '@michengai/dsh-codex-pet', version: '1.1.7' },
+  { packageName: '@michengai/dsh-btw', version: '1.4.8' },
+  { packageName: '@michengai/dsh-simplify', version: '1.0.18' },
+  { packageName: '@michengai/dsh-code-review', version: '1.0.21' },
+  { packageName: '@michengai/dsh-pua', version: '1.0.20' },
+  { packageName: 'dsh-better-sidebar', version: '0.35.1' },
+  { packageName: 'dshmarket', version: '1.88.2' },
+  { packageName: 'dsh-context', version: '0.95.3' },
 ]
 
 /** 离线 store 只放仍随包的社区插件，官方运行时单独预装。 */
