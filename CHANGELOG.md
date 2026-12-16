@@ -4,6 +4,14 @@
 
 The five most recent published versions are listed below.
 
+## 1.0.105 — 2026-12-16
+
+**Host and bundled plugins**
+
+- The bundled DSH runtime moves to 0.3.0-rc.3, together with group (1.2.1), scope (0.3.0-rc.3), timeout (0.3.0-rc.3) and the required launch dependencies.
+- Bundled plugins are upgraded to their latest versions: Codex UI 2.4.23, IM Connect 1.0.65, Automation 1.1.10, Skills Manager 1.5.16, Archive Manager 1.9.1, Agency Agents 1.4.9, Codex Pet 1.1.8, BTW 1.4.9, Simplify 1.0.19, Code Review 1.0.22, PUA 1.0.21, Better Sidebar 0.35.1, dshmarket 1.88.3, and Context 0.96.0. The packaged build stages these exact versions.
+- New installs continue to bundle Context. Upgrades from older versions can install the bundled plugins offline and keep your existing plugin configuration.
+
 ## 1.0.104 — 2026-12-15
 
 **Host and bundled plugins**
@@ -35,13 +43,5 @@ The five most recent published versions are listed below.
 
 - The bundled DSH runtime moves to 0.2.3-alpha.2, together with group (1.2.0-alpha.1), scope (0.2.3-alpha.2), timeout (0.2.3-alpha.2) and the required launch dependencies.
 - Bundled plugins are upgraded to their latest versions: Codex UI 2.4.7, IM Connect 1.0.57, Automation 1.1.3, Skills Manager 1.5.5, Archive Manager 1.5.0, Agency Agents 1.3.2, Codex Pet 1.1.2, BTW 1.4.3, Simplify 1.0.13, Code Review 1.0.15, PUA 1.0.15, Better Sidebar 0.33.0, dshmarket 1.84.1, and Context 0.87.1. The packaged build stages these exact versions.
-- New installs continue to bundle Context. Upgrades from older versions can install the bundled plugins offline and keep your existing plugin configuration.
-
-## 1.0.98 — 2026-11-20
-
-**Host and bundled plugins**
-
-- The bundled DSH runtime moves to 0.2.2-rc.5, together with group (1.1.0), scope (0.2.2-rc.5), timeout (0.2.2-rc.5) and the required launch dependencies.
-- Bundled plugins are upgraded to their latest versions: Codex UI 2.4.0, IM Connect 1.0.46, Automation 1.1.0, Skills Manager 1.5.0, Archive Manager 1.4.1, Agency Agents 1.3.0, Codex Pet 1.1.1, BTW 1.4.2, Simplify 1.0.11, Code Review 1.0.14, PUA 1.0.13, Better Sidebar 0.32.1, dshmarket 1.73.23, and Context 0.86.0. The packaged build stages these exact versions.
 - New installs continue to bundle Context. Upgrades from older versions can install the bundled plugins offline and keep your existing plugin configuration.
 
