@@ -1,6 +1,6 @@
 {
   "name": "deepseek-harness-desktop",
-  "version": "1.0.105",
+  "version": "1.0.106",
   "description": "DeepSeek Harness 原生桌面启动器",
   "author": "MichengAI",
   "desktopName": "DSH Codex Desktop",
@@ -21,7 +21,7 @@
       "linux-arm64": "B8F5804352B9AA4F85B08680B5F0F9D98B3FA1F8962BA6666B81BC9D4E1BC04D",
       "linux-x64": "33A44002E9325102D5C6B62DED489D780FA5DE598991538BC3C83187718CE48F"
     },
-    "bundledDshVersion": "0.3.0-rc.3"
+    "bundledDshVersion": "0.3.0-rc.4"
   },
   "main": "dist/src/main.js",
   "scripts": {
